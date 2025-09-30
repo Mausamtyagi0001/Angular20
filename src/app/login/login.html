@@ -1,0 +1,33 @@
+<div class="fb-login-wrapper">
+    <div class="fb-left">
+        <h1 class="fb-logo">Voletic</h1>
+        <p class="fb-tagline">Voletic helps you connect and share with the people in your life.</p>
+    </div>
+
+    <div class="fb-right">
+        <div class="fb-card">
+            <form (ngSubmit)="onSubmit()">
+                <input type="text" class="fb-input" placeholder="Email address or phone number" [(ngModel)]="email"
+                    name="email" required />
+                <input type="password" class="fb-input" placeholder="Password" [(ngModel)]="password" name="password"
+                    required />
+
+                <button class="fb-btn fb-login-btn" type="submit" [disabled]="loading">
+                    {{ loading ? 'Logging in...' : 'Log in' }}
+                </button>
+
+                <a class="fb-forgot" href="#">Forgotten password?</a>
+
+                <div class="fb-divider"></div>
+
+                <button type="button" class="fb-btn fb-create-btn">Create new account</button>
+
+                <div class="fb-error" *ngIf="error">{{ error }}</div>
+            </form>
+        </div>
+
+        <p class="fb-create-page">
+            <a href="#"><strong>Create a Page</strong></a> for a celebrity, brand or business.
+        </p>
+    </div>
+</div>

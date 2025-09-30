@@ -1,0 +1,22 @@
+<div class="card">
+  <header style="display:flex; align-items:center; gap:.5rem; margin-bottom: .75rem;">
+    <h2 style="margin:0;">{{ title() }}</h2>
+    <span class="spacer"></span>
+    <a class="btn btn-outline" [routerLink]="['/products']">Back</a>
+  </header>
+
+  <div class="form-row">
+    <label>Name</label>
+    <input type="text" [ngModel]="name()" (ngModelChange)="name.set($event)" placeholder="Product name" />
+
+    <label>Price</label>
+    <input type="number" [ngModel]="price()" (ngModelChange)="price.set($event)" />
+
+    <label>Stock</label>
+    <input type="number" [ngModel]="stock()" (ngModelChange)="stock.set($event)" />
+
+    <div class="form-actions">
+      <button class="btn btn-primary" (click)="save()">Save</button>
+    </div>
+  </div>
+</div>

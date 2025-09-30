@@ -1,0 +1,41 @@
+:root {
+    --header-h: 56px;
+    /* header height */
+    --sidebar-w: 240px;
+    /* sidebar width (expanded) */
+}
+
+/* Make header occupy its own row */
+app-header {
+    display: block;
+    height: var(--header-h);
+    position: sticky;
+    /* sticks on top while scrolling content */
+    top: 0;
+    z-index: 10;
+}
+
+/* 2-column layout under the header: sidebar + content */
+.app-layout {
+    display: grid;
+    grid-template-columns: var(--sidebar-w) 1fr;
+    /* take full height minus header */
+    min-height: calc(100dvh - var(--header-h));
+    align-items: stretch;
+}
+
+/* Sidebar column */
+app-sidebar {
+    /* Let inner sidebar handle its own scrolling; align with content */
+    position: relative;
+    z-index: 5;
+}
+
+ 
+
+/* Mobile: collapse to single column (sidebar can overlay or be hidden) */
+@media (max-width: 768px) {
+    .app-layout {
+        grid-template-columns: 1fr;
+    }
+}

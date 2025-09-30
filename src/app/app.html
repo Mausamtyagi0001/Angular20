@@ -1,6 +1,9 @@
-<div style="text-align: center; margin-top: 50px;">
-  <h1>Welcome to Sam Tyagi </h1>
+<app-header *ngIf="!hideSidebar()"></app-header>
+
+<div class="app-layout">
+  <app-sidebar *ngIf="!hideSidebar()"></app-sidebar>
+
+  <main class="app-content">
+    <router-outlet></router-outlet>
+  </main>
 </div>
-
-
-<router-outlet></router-outlet>
