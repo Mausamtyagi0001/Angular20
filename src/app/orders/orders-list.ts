@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { NgFor, NgIf, CurrencyPipe } from '@angular/common';
 import { Router, RouterLink } from '@angular/router';
-import { OrdersService } from './orders.service';
+import { OrdersService } from '../core/services/orders.service';
 
 @Component({
   selector: 'app-orders-list',

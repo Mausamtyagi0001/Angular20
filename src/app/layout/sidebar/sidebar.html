@@ -1,0 +1,19 @@
+<nav class="sidebar" [class.collapsed]="collapsed()" aria-label="Main navigation">
+    <header class="sidebar__header">
+        <button type="button" class="toggle" (click)="toggleSidebar()" aria-label="Toggle sidebar">
+            ☰
+        </button>
+        <span class="brand" *ngIf="!collapsed()">My App</span>
+    </header>
+
+    <ul class="menu">
+        <li *ngFor="let item of navItems">
+            <a [routerLink]="item.path" routerLinkActive="active"
+                [routerLinkActiveOptions]="{ exact: item.exact ?? false }" class="link"
+                [ngClass]="{ compact: collapsed() }">
+                <span class="icon">{{ item.icon || '•' }}</span>
+                <span class="text" *ngIf="!collapsed()">{{ item.label }}</span>
+            </a>
+        </li>
+    </ul>
+</nav>

@@ -5,7 +5,7 @@ import { NgClass, NgFor, NgIf } from '@angular/common';
 interface NavItem {
   label: string;
   path: string;
-  icon?: string;   // emoji ya icon font ka placeholder
+  icon?: string;
   exact?: boolean;
 }
 

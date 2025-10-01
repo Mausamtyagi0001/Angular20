@@ -2,7 +2,7 @@ import { Component, inject, signal, computed } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
-import { ProductsService } from './products.service';
+import { ProductsService } from '../core/services/products.service';
 
 @Component({
   selector: 'app-product-edit',

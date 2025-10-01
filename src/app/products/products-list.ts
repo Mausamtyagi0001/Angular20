@@ -1,7 +1,7 @@
 import { Component, inject, signal } from '@angular/core';
 import { NgFor, NgIf, CurrencyPipe } from '@angular/common';
 import { Router, RouterLink } from '@angular/router';
-import { ProductsService, Product } from './products.service';
+import { ProductsService, Product } from '../core/services/products.service';
 
 @Component({
   selector: 'app-products-list',

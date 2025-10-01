@@ -23,9 +23,20 @@ export class Login {
     this.loading = true;
     setTimeout(() => {
       this.loading = false;
-      this.router.navigateByUrl('/home');
+      this.router.navigateByUrl('/dashboard');
     }, 500);
   }
 
+  createAccount() {
+    this.router.navigateByUrl('/create');
+  }
+
+  forgotPassward() {
+    this.router.navigateByUrl('/forgotpassward');
+  }
+
+  logout() {
+    this.router.navigateByUrl('/logout');
+  }
 
 }

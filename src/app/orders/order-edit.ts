@@ -2,7 +2,7 @@ import { Component, inject, signal, computed } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
-import { OrdersService } from './orders.service';
+import { OrdersService } from '../core/services/orders.service';
 
 @Component({
   selector: 'app-order-edit',
